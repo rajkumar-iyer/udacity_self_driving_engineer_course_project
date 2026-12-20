@@ -41,4 +41,4 @@ The full experiment write-up is in the last cell of [`1_train_model.ipynb`](1_mo
 
 ## Running the notebooks
 
-The notebooks are meant to run on AWS SageMaker with the SageMaker Python SDK v3. They also need files from Udacity's starter project that are not included here, such as the Docker build files, `run_training.sh`, `visualization_utils` and the test frames. Training used an `ml.g5.xlarge` instance and inference an `ml.g4dn.xlarge`. Both are billed by AWS, so delete the endpoint when you finish.
+The notebooks are meant to run on AWS SageMaker with the SageMaker Python SDK v3. They also need files from Udacity's starter project that are not included here, such as the Docker build files, `run_training.sh`, `visualization_utils` and the test frames. Training used an `ml.g5.xlarge` instance and inference an `ml.g4dn.xlarge`.
